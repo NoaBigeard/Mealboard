@@ -1,38 +1,30 @@
 # MealBoard
 
-This template should help get you started developing with Vue 3 in Vite.
+MealBoard est une application web de gestion de repas permettant d'organiser ses menus et ses recettes.
 
-## Recommended IDE Setup
+## Fonctionnalités
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Consultation et gestion des recettes
+- Organisation des repas
+- Planification hebdomadaire des repas
+- Interface responsive
 
-## Recommended Browser Setup
+## Technologies utilisées
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- Vue.js 3
+- Vite
+- JavaScript
+- HTML
+- CSS
+- API REST ou autre technologie utilisée
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+## Installation
 
 ```sh
+git clone https://github.com/<utilisateur>/<depot>.git
+cd <depot>
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+Noa Bigeard
