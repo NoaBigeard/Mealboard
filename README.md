@@ -21,7 +21,7 @@ MealBoard est une application web de gestion de repas permettant d'organiser ses
 ## Installation
 
 ```sh
-git clone https://github.com/<utilisateur>/<depot>.git
+git clone https://github.com/NoaBigeard/Mealboard.git
 cd <depot>
 npm install
 npm run dev
