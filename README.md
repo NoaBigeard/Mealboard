@@ -8,13 +8,6 @@ Le projet est développé dans une démarche personnelle, avec une attention par
 
 **État du projet :** En cours de développement.
 
----
-
-## Aperçu du projet
-
-*Les captures d'écran de l'application seront ajoutées ici.*
-
-<!-- Ajouter ici des captures d'écran de MealBoard -->
 
 ---
 
